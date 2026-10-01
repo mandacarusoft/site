@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-sand-50 text-cactus-900 font-body antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display text-cactus-900;
+  }
+
+  ::selection {
+    @apply bg-sunset-500/20 text-cactus-900;
+  }
+
+  :focus-visible {
+    outline: 2px solid #f7721d;
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .section-pad {
+    @apply px-6 sm:px-8 lg:px-12 py-20 sm:py-24;
+  }
+
+  .content-wrap {
+    @apply max-w-content mx-auto;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
