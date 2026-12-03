@@ -26,7 +26,7 @@ export default function App() {
           <p className="eyebrow">MANDACARU SOFT APRESENTA</p>
           <h1>Uma nova ideia.<br />Um novo <span>horizonte.</span></h1>
           <p className="launch-description">Nossa plataforma está chegando. Um novo capítulo feito de tecnologia, propósito e vontade de ir além.</p>
-          <div className="launch-date"><CalendarDays size={20} aria-hidden="true" /><div><time dateTime={launchDate}>Segunda-feira, 7 de dezembro de 2026</time><span>Às 8h da manhã · Horário da Bahia (UTC−3)</span></div></div>
+          <div className="launch-date"><CalendarDays size={20} aria-hidden="true" /><div><time dateTime={launchDate}>Segunda-feira, 7 de dezembro de 2026</time><span>Às 8h da manhã</span></div></div>
           <a className="calendar-button" href="/lancamento-mandacarusoft.ics" download>Salvar na minha agenda <CalendarDays size={18} aria-hidden="true" /></a>
           <p className="small-note">O próximo passo começa aqui. Volte no dia do lançamento.</p>
         </div>
