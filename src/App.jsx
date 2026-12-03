@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { CalendarDays, Github, RotateCcw } from 'lucide-react'
-import logo from './assets/logo.png'
+import logo from './assets/logo-transparent.png'
 import { launchDate, remainingTime } from './lib/launch.js'
 
 export default function App() {
@@ -27,7 +27,7 @@ export default function App() {
       {intro && <BrandEntrance onFinish={finishIntro} />}
       <div className={`launch-page ${intro ? 'awaiting-entrance' : 'page-revealed'}`} id="inicio" {...(intro ? { inert: '' } : {})}>
       <header className="launch-header">
-        <a className="brand" href="#inicio" aria-label="MandacaruSoft — início"><img src={logo} alt="Mandacaru Soft" width="610" height="442" /></a>
+        <a className="brand" href="#inicio" aria-label="MandacaruSoft — início"><img src={logo} alt="Mandacaru Soft" width="1474" height="1067" /></a>
         <button ref={replayButton} type="button" className="replay-intro" onClick={() => setIntro(true)}><RotateCcw size={14} aria-hidden="true" /> Rever abertura</button>
         <span className="launch-badge">{remaining.finished ? 'Um novo começo' : 'Lançamento em breve'}</span>
       </header>
@@ -41,7 +41,7 @@ export default function App() {
           <p className="small-note">O próximo passo começa aqui. Volte no dia do lançamento.</p>
         </div>
         <section className="countdown-panel" aria-labelledby="countdown-title">
-          <div className="sunrise" aria-hidden="true"><div className="sun" /><div className="hero-brand"><img src={logo} alt="" width="610" height="442" /></div><div className="horizon" /><span className="sun-caption">DO NORDESTE PARA O FUTURO</span></div>
+          <div className="sunrise" aria-hidden="true"><div className="sun" /><div className="hero-brand"><img src={logo} alt="" width="1474" height="1067" /></div><div className="horizon" /><span className="sun-caption">DO NORDESTE PARA O FUTURO</span></div>
           <div className="countdown-content">
             <p className="eyebrow" id="countdown-title">{remaining.finished ? 'CHEGOU O GRANDE DIA' : 'FALTA POUCO PARA UM NOVO COMEÇO'}</p>
             <div className="countdown" role="timer" aria-label="Tempo restante para o lançamento">
@@ -67,7 +67,7 @@ function BrandEntrance({ onFinish }) {
     const finish = () => {
       onFinish()
     }
-    const timer = window.setTimeout(finish, 3400)
+    const timer = window.setTimeout(finish, 4200)
     const media = window.matchMedia('(prefers-reduced-motion: reduce)')
     const onPreference = () => { if (media.matches) finish() }
     if (media.matches) finish()
@@ -86,12 +86,18 @@ function BrandEntrance({ onFinish }) {
       if (event.key === 'Escape') skip()
       if (event.key === 'Tab') { event.preventDefault(); skipButton.current?.focus() }
     }}>
+      <div className="entrance-glow" aria-hidden="true" />
       <div className="entrance-grid" aria-hidden="true" />
+      <div className="entrance-sparks" aria-hidden="true">{Array.from({ length: 8 }, (_, index) => <i key={index} style={{ '--spark': index }} />)}</div>
       <div className="entrance-orbit orbit-one" aria-hidden="true" />
       <div className="entrance-orbit orbit-two" aria-hidden="true" />
       <div className="entrance-center">
         <p className="entrance-eyebrow">RAÍZES FORTES. NOVOS HORIZONTES.</p>
-        <div className="entrance-logo"><img src={logo} alt="Mandacaru Soft" width="610" height="442" /></div>
+        <div className="entrance-logo" role="img" aria-label="Mandacaru Soft">
+          <div className="logo-layer logo-symbol" aria-hidden="true"><img src={logo} alt="" width="1474" height="1067" /></div>
+          <div className="logo-layer logo-name" aria-hidden="true"><img src={logo} alt="" width="1474" height="1067" /></div>
+          <div className="logo-layer logo-soft" aria-hidden="true"><img src={logo} alt="" width="1474" height="1067" /></div>
+        </div>
         <p className="entrance-tagline">O futuro começa com uma ideia.</p>
         <div className="entrance-line" aria-hidden="true"><span /></div>
       </div>
