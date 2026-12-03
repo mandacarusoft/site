@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MandacaruSoft//Lancamento//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lancamento-20261207@mandacarusoft.com.br
+DTSTAMP:20261203T120000Z
+DTSTART:20261207T110000Z
+SUMMARY:Lançamento da plataforma MandacaruSoft
+DESCRIPTION:Acompanhe o lançamento em https://mandacarusoft.com.br/
+URL:https://mandacarusoft.com.br/
+END:VEVENT
+END:VCALENDAR
