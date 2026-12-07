@@ -1,9 +1,25 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { CalendarDays, Github, RotateCcw } from 'lucide-react'
 import logo from './assets/logo-transparent.png'
+import LaunchHome from './LaunchHome.jsx'
 import { launchDate, remainingTime } from './lib/launch.js'
 
 export default function App() {
+  const [launched, setLaunched] = useState(() => remainingTime().finished)
+  useEffect(() => {
+    if (launched) return
+    const refresh = () => setLaunched(remainingTime().finished)
+    const timer = window.setInterval(refresh, 1000)
+    window.addEventListener('focus', refresh)
+    return () => {
+      window.clearInterval(timer)
+      window.removeEventListener('focus', refresh)
+    }
+  }, [launched])
+  return launched ? <LaunchHome /> : <CountdownPage />
+}
+
+function CountdownPage() {
   const [intro, setIntro] = useState(() => !window.matchMedia('(prefers-reduced-motion: reduce)').matches)
   const replayButton = useRef(null)
   const wasIntro = useRef(intro)

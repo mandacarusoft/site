@@ -1,0 +1,23 @@
+.ms-home{--ink:#0b2e22;--paper:#fdfcfa;--muted:#40594c;--accent:#a33b13;min-height:100vh;color:var(--ink);background:var(--paper)}
+.ms-wrap{width:min(calc(100% - 3rem),72rem);margin-inline:auto}
+.ms-skip{position:absolute;z-index:2;top:.5rem;left:.5rem;transform:translateY(-150%);background:var(--ink);color:#fff;padding:.6rem 1rem}.ms-skip:focus{transform:none}
+.ms-header{min-height:5.75rem;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #0b2e2222;gap:1.25rem}
+.ms-logo{width:7.4rem;height:auto;display:block}
+.ms-header nav,.ms-footer a{display:flex;align-items:center;gap:1.2rem}
+.ms-header nav a,.ms-footer a{text-decoration:underline;text-underline-offset:.25em;text-decoration-color:#0b2e2260;color:var(--ink)}
+.ms-hero{padding-block:clamp(2.5rem,6vw,5.5rem);display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:clamp(1.5rem,5vw,4.5rem)}
+.ms-kicker{display:flex;align-items:center;gap:.45rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:.72rem;color:var(--accent)}
+.ms-hero h1,.ms-release h2,.ms-about h2{font-family:'Space Grotesk',sans-serif;letter-spacing:-.055em;line-height:1.07}
+.ms-hero h1{font-size:clamp(2.65rem,6.2vw,5.05rem);margin-top:1rem}.ms-hero h1 em{font-style:normal;color:#2d674e}
+.ms-intro,.ms-release p:not(.ms-kicker),.ms-about p:not(.ms-kicker){max-width:55ch;margin-top:1.1rem;line-height:1.65;color:var(--muted)}
+.ms-intro{font-size:1.12rem}.ms-primary{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;padding:.85rem 1.2rem;min-height:3rem;border-radius:.55rem;background:var(--ink);color:white;font-weight:650;white-space:nowrap}.ms-primary:hover{background:#245640}.ms-hero .ms-primary{margin-top:1.6rem}
+.ms-visual{position:relative;isolation:isolate;overflow:hidden;border-radius:1.25rem;min-height:24rem;display:grid;place-items:center;background:linear-gradient(160deg,#153e31,#071e16);border:1px solid #ffffff2b}
+.ms-orb{position:absolute;z-index:-2;width:18rem;aspect-ratio:1;top:2.3rem;right:-2.8rem;border-radius:50%;background:linear-gradient(150deg,#fed2ac,#f7721d 68%,#a43c16);box-shadow:0 0 4rem #f7721d44}
+.ms-horizon{position:absolute;z-index:-1;inset:55% -20% -10%;transform:rotate(-9deg);background:#123827;border-top:1px solid #fff4}
+.ms-demo{width:min(16rem,84%);background:var(--paper);border-radius:1rem;padding:1.1rem;box-shadow:0 1.2rem 4rem #0006;display:flex;flex-direction:column;gap:.6rem}
+.ms-demo-icon{color:var(--accent);display:grid;place-items:center;width:2.5rem;height:2.5rem;background:#fbe7d8;border-radius:.7rem}.ms-demo strong{font:700 1.75rem 'Space Grotesk',sans-serif}
+.ms-demo div{display:flex;align-items:center;gap:.55rem;background:#edf3ef;padding:.55rem .65rem;border-radius:.42rem;font-size:.86rem}
+.ms-release{scroll-margin-top:1rem;background:#eff4ee;border:1px solid #0b2e2225;border-radius:1rem;padding:clamp(1.35rem,4vw,3.15rem);display:flex;align-items:center;justify-content:space-between;gap:1.6rem}
+.ms-release h2,.ms-about h2{font-size:clamp(2rem,4.2vw,3.2rem);margin-top:.6rem}
+.ms-about{padding-block:clamp(2.5rem,6vw,5rem)}.ms-footer{border-top:1px solid #0b2e2222;padding-block:1.25rem;display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap;font-size:.88rem;color:var(--muted)}.ms-footer a{gap:.45rem}
+@media(max-width:760px){.ms-wrap{width:calc(100% - 2rem)}.ms-header{min-height:4.6rem}.ms-logo{width:6rem}.ms-hero{grid-template-columns:1fr}.ms-visual{min-height:16rem}.ms-orb{width:14rem;top:0}.ms-release{align-items:flex-start;flex-direction:column}.ms-hero h1{font-size:clamp(2.35rem,9vw,4rem)}}
