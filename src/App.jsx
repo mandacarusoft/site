@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { CalendarDays, Github, RotateCcw } from 'lucide-react'
+import { CalendarDays, RotateCcw } from 'lucide-react'
 import logo from './assets/logo-transparent.png'
 import LaunchHome from './LaunchHome.jsx'
 import { launchDate, remainingTime } from './lib/launch.js'
@@ -67,7 +67,7 @@ function CountdownPage() {
           </div>
         </section>
       </main>
-      <footer className="launch-footer"><span>© {new Date().getFullYear()} MandacaruSoft</span><span>Tecnologia com raízes. Ideias sem limites.</span><a href="https://github.com/mandacarusoft" target="_blank" rel="noreferrer"><Github size={17} aria-hidden="true" /> Nosso GitHub</a></footer>
+      <footer className="launch-footer"><span>© {new Date().getFullYear()} MandacaruSoft</span><span>Tecnologia com raízes. Ideias sem limites.</span></footer>
       </div>
     </>
   )
