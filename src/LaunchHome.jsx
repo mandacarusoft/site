@@ -1,9 +1,8 @@
-import { ArrowDown, ArrowUpRight, CalendarDays, Check, Github, LayoutGrid, MapPin } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, CalendarDays, Check, LayoutGrid, MapPin } from 'lucide-react'
 import logo from './assets/logo-transparent.png'
 import './styles/launch-home.css'
 
 const zelupia = 'https://zelupia.mandacarusoft.com.br'
-const github = 'https://github.com/mandacarusoft'
 
 export default function LaunchHome() {
   return (
@@ -44,7 +43,7 @@ export default function LaunchHome() {
           <p>Uma startup de tecnologia do Nordeste. Desenvolvemos aplicações web para resolver problemas do dia a dia, começando por agendamentos.</p>
         </section>
       </main>
-      <footer className="ms-footer ms-wrap"><span>© {new Date().getFullYear()} Mandacaru Soft</span><a href={github}><Github size={17} aria-hidden="true" /> Mandacaru Soft no GitHub</a></footer>
+      <footer className="ms-footer ms-wrap"><span>© {new Date().getFullYear()} Mandacaru Soft</span></footer>
     </div>
   )
 }
