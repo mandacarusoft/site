@@ -1,4 +1,4 @@
-import { Github, Instagram, Linkedin } from 'lucide-react'
+import { Instagram, Linkedin } from 'lucide-react'
 import Logo from './Logo.jsx'
 import { navLinks, socialLinks, contactEmail } from '../data/nav.js'
 
@@ -33,15 +33,6 @@ export default function Footer() {
           <div>
             <h3 className="text-sm font-semibold text-white/90 mb-4">Conecte-se</h3>
             <div className="flex items-center gap-3 mb-5">
-              <a
-                href={socialLinks.github}
-                target="_blank"
-                rel="noreferrer"
-                aria-label="GitHub"
-                className="p-2.5 rounded-full bg-white/5 hover:bg-sunset-500 transition-colors"
-              >
-                <Github size={17} />
-              </a>
               <a
                 href={socialLinks.instagram}
                 target="_blank"
